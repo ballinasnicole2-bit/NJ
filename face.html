@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eyes</title>
+    <!-- Enlace a la hoja de estilos principal -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/eyes.css"> 
+    <!-- Fuentes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Dancing+Script&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <!-- Logo (mismo que en index.html) -->
+                <img src="img/logo.jpg" class="logo-img">
+            </div>
+            <h1 class="brand-name">NJ Beauty Cosmetics</h1>
+            <div class="icons-container">
+                <!-- Icono de Búsqueda -->
+                <i class="fas fa-search header-icon"></i>
+                <!-- Icono de Carrito de Compras -->
+                <i class="fas fa-shopping-cart header-icon cart-icon"></i> <!-- Añadido clase cart-icon para el badge -->
+            </div>
+        </div>
+    </header>
+
+    <nav class="secondary-navigation">
+        <ul>
+	     <li><a href="index.html">inicio</a></li>
+            <li><a href="eyes.html"> Eyes</a></li>
+            <li><a href="blush.html"> Blush</a></li>
+            <li><a href="lips.html"> Lips</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="face.html">Face</a></li>
+            
+        </ul>
+    </nav>
+
+    <main>
+        <section class="page-title-section">
+            <h2>Face</h2>
+            <p>Solo lo mejor para tu rostro</p>
+        </section>
+
+        <section class="product-grid-container">
+            <div class="product-grid">
+                <!-- Producto 1 -->
+                <div class="product-item" data-id="prod1">
+                    <div class="product-image-wrapper">
+                        <img src="img/basematte.jpg" alt="Saniye">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">BaseLíquida-matte control</h3>
+                                <span class="product-price">$202.00 MX</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #e91e63;"></span>
+                                    <span class="color-option" style="background-color: #f50057;"></span>
+                                    <span class="color-option" style="background-color: #ff80ab;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-item" data-id="prod2">
+                    <div class="product-image-wrapper">
+                        <img src="img/cristal.jpg" alt="bolas">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Bolas de cristal para masaje facial </h3>
+                                <span class="product-price">$68.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #FFFFFF;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-item" data-id="prod3">
+                    <div class="product-image-wrapper">
+                        <img src="img/fijador.jpg" alt="Fijador de maquillaje All Day">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Fijador de maquillaje All Day</h3>
+                                <span class="product-price">$40.00</span>
+                                
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="product-item" data-id="prod4">
+                    <div class="product-image-wrapper">
+                        <img src="img/desmaquillante.jpg" alt="desmaquillante ">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Desmaquillante Saniye</h3>
+                                <span class="product-price">$46.00</span>
+                               
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-item" data-id="prod5">
+                    <div class="product-image-wrapper">
+                        <img src="img/exfoliante.jpg" alt="exfoliante">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Gel exfoliante </h3>
+                                <span class="product-price">$144.00</span>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="product-item" data-id="prod6">
+                    <div class="product-image-wrapper">
+                        <img src="img/lapiz.jpg" alt="lapiz">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Lápiz para difuminar poros</h3>
+                                <span class="product-price">$86.00</span>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Producto 7 -->
+                 <div class="product-item" data-id="prod7">
+                    <div class="product-image-wrapper">
+                        <img src="img/iluminador.jpg" alt="iluminador">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Iluminador líquido Glow Bloom</h3>
+                                <span class="product-price">$95.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #fce4ec;"></span>
+                                    <span class="color-option" style="background-color: #f8bbd0;"></span>
+                                    <span class="color-option" style="background-color: #e91e63;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 8 -->
+                <div class="product-item" data-id="prod8">
+                    <div class="product-image-wrapper">
+                        <img src="img/corrector.jpg" alt="corrector">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Corrector de cobertura total Like Magic </h3>
+                                <span class="product-price">$103.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #ffffff;"></span>
+				    <span class="color-option" style="background-color: #ffffff;"></span>
+				    <span class="color-option" style="background-color: #ffffff;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 9 -->
+                <div class="product-item" data-id="prod9">
+                    <div class="product-image-wrapper">
+                        <img src="img/polvof.jpg" alt="fijador">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Polvo fijador Baked Glow-Translúcido</h3>
+                                <span class="product-price">$105.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #5d4037;"></span>
+                                    <span class="color-option" style="background-color: #000000;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                
+                 <!-- Producto 10 -->
+                 <div class="product-item" data-id="prod10">
+                    <div class="product-image-wrapper">
+                        <img src="img/esponjas.jpg" alt="fuits">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Esponjas diseño de frutas</h3>
+                                <span class="product-price">$15.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #fbc02d;"></span>
+                                    <span class="color-option" style="background-color: #fff9c4;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 11 -->
+                <div class="product-item" data-id="prod11">
+                    <div class="product-image-wrapper">
+                        <img src="img/brocer.jpg" alt="broncer">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Dream Touch Bronceador</h3>
+                                <span class="product-price">$103.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #000000;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 12 -->
+                <div class="product-item" data-id="prod12">
+                    <div class="product-image-wrapper">
+                        <img src="img/parches.jpg" alt="parches">
+                        <div class="product-hover-details">
+                            <div class="product-info">
+                                <h3 class="product-name">Parches para el acné</h3>
+                                <span class="product-price">$23.00</span>
+                                <div class="product-colors">
+                                    <span>Colores:</span>
+                                    <span class="color-option" style="background-color: #000000;"></span>
+                                </div>
+                            </div>
+                            <button class="add-to-cart-btn">Agregar al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ventana Modal para Detalles del Producto -->
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <div class="modal-body">
+                    <div class="modal-image-container">
+                        <img id="modalProductImage" src="" alt="Imagen del Producto">
+                    </div>
+                    <div class="modal-product-details">
+                        <h2 id="modalProductName"></h2>
+                        <p id="modalProductPrice"></p>
+                        <div class="modal-product-colors">
+                            <span>Color:</span>
+                            <select id="modalProductColorSelect">
+                                <!-- Opciones de color se añadirán con JS -->
+                            </select>
+                        </div>
+                        <div class="modal-quantity-selector">
+                            <span>Cantidad:</span>
+                            <button id="decrementQuantity">-</button>
+                            <input type="number" id="modalQuantity" value="1" min="1">
+                            <button id="incrementQuantity">+</button>
+                        </div>
+                        <button id="modalAddToCartBtn" class="add-to-cart-btn">Agregar al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ventana Emergente de Confirmación -->
+        <div id="addToCartPopup" class="popup">
+            <i class="fas fa-check-circle popup-icon"></i>
+            <p>¡Agregado con éxito!</p>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 NJ Beauty Cosmetics. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <!-- El script.js principal se mantiene -->
+    <script src="js/script.js"></script>
+    <!-- Nuevo script específico para la página Eyes -->
+    <script src="js/main.js"></script>
+</body>
+</html>
